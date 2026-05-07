@@ -1,11 +1,12 @@
 import { Inngest } from "inngest";
-import Attendance from "../models/Attendance";
-import Employee from "../models/Employee";
+import Attendance from "../models/Attendance.js";
+import Employee from "../models/Employee.js";
 
 // Create a client to send and receive events
 export const inngest = new Inngest({ id: "EMS" });
 
 //Auto  Check-out for Employees
+/*
 const autoCheckout = inngest.createFunction(
     { id: "auto-check-out" }, { event: "employee/check-out" },
     async ({ event, step }) => {
@@ -33,6 +34,8 @@ const autoCheckout = inngest.createFunction(
         }
     },
 );
+
+*/
 
 // Create an empty array where we'll export future Inngest functions
 export const functions = [];
